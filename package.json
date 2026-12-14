@@ -1,0 +1,17 @@
+{
+  "name": "snake-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SNAKE 3D - a Three.js snake game",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --sourcemap --format=iife --target=es2020 --outfile=dist/snake3d.js",
+    "dev": "esbuild src/main.js --bundle --sourcemap --format=iife --target=es2020 --outfile=dist/snake3d.js --watch --servedir=.",
+    "serve": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "*"
+  }
+}
